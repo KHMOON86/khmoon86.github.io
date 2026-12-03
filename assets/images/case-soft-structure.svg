@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="SOFT STRUCTURE 니트 라인">
+  <defs>
+    <linearGradient id="g" x1="1" y1="0" x2="0" y2="1">
+      <stop stop-color="#2a2630"/><stop offset="1" stop-color="#1e2130"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#g)"/>
+  <ellipse cx="600" cy="340" rx="220" ry="200" fill="rgba(201,160,156,0.18)"/>
+  <path d="M380 480 Q600 280 820 480" fill="none" stroke="rgba(236,233,229,0.25)" stroke-width="2"/>
+  <path d="M400 520 Q600 340 800 520" fill="none" stroke="rgba(236,233,229,0.15)" stroke-width="2"/>
+  <text x="600" y="680" fill="rgba(236,233,229,0.45)" font-family="Georgia,serif" font-size="28" text-anchor="middle">SOFT STRUCTURE · 23SS</text>
+</svg>

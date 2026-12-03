@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="EVENING FORM 협업 라인">
+  <defs>
+    <linearGradient id="g" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop stop-color="#14161f"/><stop offset="1" stop-color="#252836"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#g)"/>
+  <path d="M600 140 L720 600 L480 600 Z" fill="rgba(236,233,229,0.07)" stroke="rgba(201,160,156,0.35)" stroke-width="1.5"/>
+  <line x1="600" y1="200" x2="600" y2="560" stroke="rgba(154,143,106,0.4)" stroke-width="1"/>
+  <text x="600" y="680" fill="rgba(236,233,229,0.45)" font-family="Georgia,serif" font-size="28" text-anchor="middle">EVENING FORM · PB 24SS</text>
+</svg>
